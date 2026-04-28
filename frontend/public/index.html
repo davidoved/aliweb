@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ali Smart Finder - קניות חכמות באליאקספרס</title>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-top">
+            <div class="container">
+                <a href="/" class="logo">
+                    <span class="logo-main">Ali Smart</span>
+                    <span class="logo-sub">Finder</span>
+                </a>
+                
+                <div class="search-bar">
+                    <select class="search-category">
+                        <option value="all">הכל</option>
+                        <option value="kosher">✡️ כשר</option>
+                        <option value="hardware">🖥️ חומרה</option>
+                        <option value="electronics">📱 אלקטרוניקה</option>
+                        <option value="home">🏠 בית</option>
+                    </select>
+                    <input type="text" class="search-input" placeholder="חפש מוצרים, קטגוריות, מותגים...">
+                    <button class="search-btn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <path d="m21 21-4.35-4.35"></path>
+                        </svg>
+                    </button>
+                </div>
+                
+                <div class="header-actions">
+                    <div class="language-selector">
+                        <span class="flag">🇮🇱</span>
+                        <span>HE</span>
+                    </div>
+                    <a href="#" class="cart-btn">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 2L6 9H3L5 20H19L21 9H18L15 2H9Z"></path>
+                            <path d="M9 9V2M15 9V2"></path>
+                        </svg>
+                        <span class="cart-count">0</span>
+                        <span class="cart-text">עגלה</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <nav class="header-nav">
+            <div class="container">
+                <button class="menu-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                    <span>תפריט</span>
+                </button>
+                
+                <ul class="nav-links">
+                    <li><a href="#kosher" class="nav-link highlight">✡️ טכנולוגיה כשרה</a></li>
+                    <li><a href="#hardware" class="nav-link">🖥️ חומרה ומחשבים</a></li>
+                    <li><a href="#electronics" class="nav-link">📱 אלקטרוניקה</a></li>
+                    <li><a href="#home" class="nav-link">🏠 גאדג'טים לבית</a></li>
+                    <li><a href="#deals" class="nav-link">🔥 מבצעים</a></li>
+                    <li><a href="#workstation" class="nav-link special">⚡ בונה תחנות עבודה</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">קניות חכמות ב-AliExpress</h1>
+                <p class="hero-subtitle">AI, מעקב מחירים, ומוצרים כשרים - הכל במקום אחד</p>
+                
+                <div class="hero-features">
+                    <div class="feature-card">
+                        <div class="feature-icon">🤖</div>
+                        <h3>סיכום AI</h3>
+                        <p>3 סיבות לקנות/לוותר</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">⚡</div>
+                        <h3>תאימות חומרה</h3>
+                        <p>בניית מחשבים מושלמת</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">✡️</div>
+                        <h3>טכנולוגיה כשרה</h3>
+                        <p>מוצרים לשומרי מצוות</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📉</div>
+                        <h3>מעקב מחירים</h3>
+                        <p>התראות על מבצעים</p>
+                    </div>
+                </div>
+                
+                <div class="hero-cta">
+                    <a href="#categories" class="btn btn-primary">גלה את הקטגוריות</a>
+                    <a href="#kosher" class="btn btn-secondary">מוצרים כשרים</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Categories Grid - AliExpress Style -->
+    <section id="categories" class="categories-section">
+        <div class="container">
+            <h2 class="section-title">קטגוריות מובילות</h2>
+            
+            <div class="categories-grid">
+                <!-- Kosher Tech -->
+                <a href="#kosher" class="category-card kosher">
+                    <div class="category-icon">✡️</div>
+                    <div class="category-content">
+                        <h3>טכנולוגיה כשרה</h3>
+                        <p>שעוני שבת, מנורות, גאדג'טים ללא חיישנים</p>
+                        <span class="category-count">6 מוצרים</span>
+                    </div>
+                    <div class="category-image">
+                        <div class="product-preview">
+                            <span class="preview-item">⏰</span>
+                            <span class="preview-item">💡</span>
+                            <span class="preview-item">📷</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <!-- Hardware -->
+                <a href="#hardware" class="category-card hardware">
+                    <div class="category-icon">🖥️</div>
+                    <div class="category-content">
+                        <h3>חומרה ומחשבים</h3>
+                        <p>RTX 5080, מעבדים, זיכרון, SSD, ועוד</p>
+                        <span class="category-count">6 מוצרים</span>
+                    </div>
+                    <div class="category-image">
+                        <div class="product-preview">
+                            <span class="preview-item">🎮</span>
+                            <span class="preview-item">💾</span>
+                            <span class="preview-item">🖥️</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <!-- Electronics -->
+                <a href="#electronics" class="category-card electronics">
+                    <div class="category-icon">📱</div>
+                    <div class="category-content">
+                        <h3>אלקטרוניקה</h3>
+                        <p>אוזניות, שעונים חכמים, סוללות, LED</p>
+                        <span class="category-count">8 מוצרים</span>
+                    </div>
+                    <div class="category-image">
+                        <div class="product-preview">
+                            <span class="preview-item">🎧</span>
+                            <span class="preview-item">⌚</span>
+                            <span class="preview-item">📷</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <!-- Home Gadgets -->
+                <a href="#home" class="category-card home">
+                    <div class="category-icon">🏠</div>
+                    <div class="category-content">
+                        <h3>גאדג'טים לבית</h3>
+                        <p>שואבים רובוטיים, מטהרי אוויר, אבטחה</p>
+                        <span class="category-count">6 מוצרים</span>
+                    </div>
+                    <div class="category-image">
+                        <div class="product-preview">
+                            <span class="preview-item">🤖</span>
+                            <span class="preview-item">💨</span>
+                            <span class="preview-item">🔒</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <!-- Deals -->
+                <a href="#deals" class="category-card deals">
+                    <div class="category-icon">🔥</div>
+                    <div class="category-content">
+                        <h3>מבצעים חמים</h3>
+                        <p>עד 70% הנחה על מוצרים נבחרים</p>
+                        <span class="category-badge">היום בלבד!</span>
+                    </div>
+                    <div class="category-image">
+                        <div class="sale-ribbon">SALE</div>
+                    </div>
+                </a>
+                
+                <!-- Workstation Builder -->
+                <a href="#workstation" class="category-card workstation">
+                    <div class="category-icon">⚡</div>
+                    <div class="category-content">
+                        <h3>בונה תחנות עבודה</h3>
+                        <p>AI Workstation Builder - תאימות מובטחת</p>
+                        <span class="category-badge special">חדש!</span>
+                    </div>
+                    <div class="category-image">
+                        <div class="builder-icon">🛠️</div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kosher Tech Products -->
+    <section id="kosher" class="products-section kosher-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge kosher-badge">✡️</div>
+                <div>
+                    <h2 class="section-title">טכנולוגיה כשרה</h2>
+                    <p class="section-subtitle">מוצרים מותאמים לשומרי מצוות ושבת</p>
+                </div>
+                <a href="#" class="view-all">הצג הכל ←</a>
+            </div>
+            
+            <div class="products-grid">
+                <!-- Product 1: Shabbat Clock -->
+                <div class="product-card">
+                    <div class="product-badges">
+                        <span class="badge kosher">✓ כשר</span>
+                        <span class="badge discount">-34%</span>
+                    </div>
+                    <div class="product-image">
+                        <div class="product-emoji">⏰</div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">שעון שבת דיגיטלי - תצוגה קבועה ללא חיישנים</h3>
+                        <div class="product-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-count">(5)</span>
+                        </div>
+                        <div class="ai-summary">
+                            <span class="ai-badge">🤖 AI</span>
+                            <span class="ai-text">מושלם לשבת • תצוגה ברורה • אין חיישנים</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">$22.99</span>
+                            <span class="original-price">$34.99</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-buy">קנה עכשיו</button>
+                            <button class="btn-details">פרטים</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 2: Shabbat Lamp -->
+                <div class="product-card">
+                    <div class="product-badges">
+                        <span class="badge kosher">✓ כשר</span>
+                        <span class="badge discount">-33%</span>
+                    </div>
+                    <div class="product-image">
+                        <div class="product-emoji">💡</div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">מנורת שבת LED חכמה - מתג ידני בלבד</h3>
+                        <div class="product-rating">
+                            <span class="stars">★★★★☆</span>
+                            <span class="rating-count">(4)</span>
+                        </div>
+                        <div class="ai-summary">
+                            <span class="ai-badge">🤖 AI</span>
+                            <span class="ai-text">אור חמים • עיצוב יפה • מושלם לקריאה</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">$39.99</span>
+                            <span class="original-price">$59.99</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-buy">קנה עכשיו</button>
+                            <button class="btn-details">פרטים</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 3: Kitchen Timer -->
+                <div class="product-card">
+                    <div class="product-badges">
+                        <span class="badge kosher">✓ כשר</span>
+                        <span class="badge discount">-40%</span>
+                    </div>
+                    <div class="product-image">
+                        <div class="product-emoji">⏱️</div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">טיימר דיגיטלי למטבח - עמיד במים ומגנטי</h3>
+                        <div class="product-rating">
+                            <span class="stars">★★★★☆</span>
+                            <span class="rating-count">(3)</span>
+                        </div>
+                        <div class="ai-summary">
+                            <span class="ai-badge">🤖 AI</span>
+                            <span class="ai-text">עמיד במים • מגנטי • קל לניקוי</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">$14.99</span>
+                            <span class="original-price">$24.99</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-buy">קנה עכשיו</button>
+                            <button class="btn-details">פרטים</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 4: Security Camera -->
+                <div class="product-card">
+                    <div class="product-badges">
+                        <span class="badge kosher">✓ כשר</span>
+                        <span class="badge discount">-34%</span>
+                    </div>
+                    <div class="product-image">
+                        <div class="product-emoji">📷</div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">מצלמה נסתרת WIFI - ללא חיישני תנועה</h3>
+                        <div class="product-rating">
+                            <span class="stars">★★★★☆</span>
+                            <span class="rating-count">(3)</span>
+                        </div>
+                        <div class="ai-summary">
+                            <span class="ai-badge">🤖 AI</span>
+                            <span class="ai-text">צילום רציף • HD 1080p • אבטחת בית</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">$45.99</span>
+                            <span class="original-price">$69.99</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-buy">קנה עכשיו</button>
+                            <button class="btn-details">פרטים</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hardware Section -->
+    <section id="hardware" class="products-section hardware-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge hardware-badge">🖥️</div>
+                <div>
+                    <h2 class="section-title">חומרה ומחשבים</h2>
+                    <p class="section-subtitle">רכיבי מחשב איכותיים לגיימרים ומקצועני AI</p>
+                </div>
+                <a href="#workstation" class="btn-workstation">⚡ בנה תחנת עבודה</a>
+            </div>
+            
+            <div class="products-grid">
+                <!-- RTX 5080 -->
+                <div class="product-card premium">
+                    <div class="product-badges">
+                        <span class="badge premium">🌟 פרימיום</span>
+                        <span class="badge discount">-15%</span>
+                    </div>
+                    <div class="product-image">
+                        <div class="product-emoji">🎮</div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">NVIDIA RTX 5080 24GB GDDR7 - כרטיס מסך מתקדם</h3>
+                        <div class="product-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-count">(5)</span>
+                        </div>
+                        <div class="specs-preview">
+                            <span class="spec">24GB VRAM</span>
+                            <span class="spec">18,432 Cores</span>
+                            <span class="spec">PCIe 5.0</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">$1,699.99</span>
+                            <span class="original-price">$1,999.99</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-buy">קנה עכשיו</button>
+                            <button class="btn-details">פרטים</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Ryzen 9950X -->
+                <div class="product-card">
+                    <div class="product-badges">
+                        <span class="badge discount">-15%</span>
+                    </div>
+                    <div class="product-image">
+                        <div class="product-emoji">🖥️</div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">AMD Ryzen 9 9950X - מעבד 16 ליבות 32 ת'רדים</h3>
+                        <div class="product-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-count">(4)</span>
+                        </div>
+                        <div class="specs-preview">
+                            <span class="spec">16 Cores</span>
+                            <span class="spec">5.7GHz Boost</span>
+                            <span class="spec">80MB Cache</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">$679.99</span>
+                            <span class="original-price">$799.99</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-buy">קנה עכשיו</button>
+                            <button class="btn-details">פרטים</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- DDR5 RAM -->
+                <div class="product-card">
+                    <div class="product-badges">
+                        <span class="badge discount">-18%</span>
+                    </div>
+                    <div class="product-image">
+                        <div class="product-emoji">💾</div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">G.Skill Trident Z5 RGB 64GB DDR5-6400</h3>
+                        <div class="product-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-count">(4)</span>
+                        </div>
+                        <div class="specs-preview">
+                            <span class="spec">64GB Kit</span>
+                            <span class="spec">6400MHz</span>
+                            <span class="spec">CL32</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">$319.99</span>
+                            <span class="original-price">$389.99</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-buy">קנה עכשיו</button>
+                            <button class="btn-details">פרטים</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- SSD -->
+                <div class="product-card">
+                    <div class="product-badges">
+                        <span class="badge discount">-24%</span>
+                    </div>
+                    <div class="product-image">
+                        <div class="product-emoji">💿</div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Samsung 990 Pro 2TB NVMe Gen4 - SSD מהיר</h3>
+                        <div class="product-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-count">(4)</span>
+                        </div>
+                        <div class="specs-preview">
+                            <span class="spec">7450MB/s</span>
+                            <span class="spec">2TB</span>
+                            <span class="spec">PCIe 4.0</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">$189.99</span>
+                            <span class="original-price">$249.99</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-buy">קנה עכשיו</button>
+                            <button class="btn-details">פרטים</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Electronics Section -->
+    <section id="electronics" class="products-section electronics-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge electronics-badge">📱</div>
+                <div>
+                    <h2 class="section-title">אלקטרוניקה</h2>
+                    <p class="section-subtitle">מוצרי אלקטרוניקה פופולריים במחירים מעולים</p>
+                </div>
+                <a href="#" class="view-all">הצג הכל ←</a>
+            </div>
+            
+            <div class="products-grid">
+                <!-- Earbuds -->
+                <div class="product-card">
+                    <div class="product-badges">
+                        <span class="badge discount">-50%</span>
+                    </div>
+                    <div class="product-image">
+                        <div class="product-emoji">🎧</div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">TWS Wireless Earbuds Pro - אוזניות אלחוטיות עם ANC</h3>
+                        <div class="product-rating">
+                            <span class="stars">★★★★☆</span>
+                            <span class="rating-count">(5)</span>
+                        </div>
+                        <div class="ai-summary">
+                            <span class="ai-badge">🤖 AI</span>
+                            <span class="ai-text">איכות שמע מעולה • ANC טוב • סוללה ארוכה</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">$49.99</span>
+                            <span class="original-price">$99.99</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-buy">קנה עכשיו</button>
+                            <button class="btn-details">פרטים</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Smart Watch -->
+                <div class="product-card">
+                    <div class="product-badges">
+                        <span class="badge discount">-44%</span>
+                    </div>
+                    <div class="product-image">
+                        <div class="product-emoji">⌚</div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Smart Watch Ultra - שעון חכם עם GPS ומד דופק</h3>
+                        <div class="product-rating">
+                            <span class="stars">★★★★☆</span>
+                            <span class="rating-count">(4)</span>
+                        </div>
+                        <div class="specs-preview">
+                            <span class="spec">GPS מובנה</span>
+                            <span class="spec">14 ימים סוללה</span>
+                            <span class="spec">AMOLED</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">$89.99</span>
+                            <span class="original-price">$159.99</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-buy">קנה עכשיו</button>
+                            <button class="btn-details">פרטים</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Power Bank -->
+                <div class="product-card">
+                    <div class="product-badges">
+                        <span class="badge discount">-42%</span>
+                    </div>
+                    <div class="product-image">
+                        <div class="product-emoji">🔋</div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Power Bank 30000mAh - סוללת גיבוי מהירה 65W</h3>
+                        <div class="product-rating">
+                            <span class="stars">★★★★☆</span>
+                            <span class="rating-count">(3)</span>
+                        </div>
+                        <div class="specs-preview">
+                            <span class="spec">30000mAh</span>
+                            <span class="spec">65W PD</span>
+                            <span class="spec">3 פורטים</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">$34.99</span>
+                            <span class="original-price">$59.99</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-buy">קנה עכשיו</button>
+                            <button class="btn-details">פרטים</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- External SSD -->
+                <div class="product-card">
+                    <div class="product-badges">
+                        <span class="badge discount">-35%</span>
+                    </div>
+                    <div class="product-image">
+                        <div class="product-emoji">💽</div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">דיסק קשיח חיצוני SSD 2TB - מהירות בזק</h3>
+                        <div class="product-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-count">(4)</span>
+                        </div>
+                        <div class="specs-preview">
+                            <span class="spec">2000MB/s</span>
+                            <span class="spec">2TB</span>
+                            <span class="spec">USB-C</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">$129.99</span>
+                            <span class="original-price">$199.99</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-buy">קנה עכשיו</button>
+                            <button class="btn-details">פרטים</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-section">
+                    <h4>✡️ טכנולוגיה כשרה</h4>
+                    <ul>
+                        <li><a href="#">שעוני שבת</a></li>
+                        <li><a href="#">מנורות שבת</a></li>
+                        <li><a href="#">טיימרים למטבח</a></li>
+                        <li><a href="#">מצלמות אבטחה</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>🖥️ חומרה ומחשבים</h4>
+                    <ul>
+                        <li><a href="#">כרטיסי מסך</a></li>
+                        <li><a href="#">מעבדים</a></li>
+                        <li><a href="#">זיכרון RAM</a></li>
+                        <li><a href="#">דיסקים קשיחים</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>📱 אלקטרוניקה</h4>
+                    <ul>
+                        <li><a href="#">אוזניות</a></li>
+                        <li><a href="#">שעונים חכמים</a></li>
+                        <li><a href="#">סוללות גיבוי</a></li>
+                        <li><a href="#">מצלמות</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>🏠 גאדג'טים לבית</h4>
+                    <ul>
+                        <li><a href="#">שואבי אבק רובוטיים</a></li>
+                        <li><a href="#">מטהרי אוויר</a></li>
+                        <li><a href="#">מצלמות אבטחה</a></li>
+                        <li><a href="#">תאורה חכמה</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-logo">
+                    <span class="logo-main">Ali Smart</span>
+                    <span class="logo-sub">Finder</span>
+                </div>
+                <p class="footer-text">© 2024 Ali Smart Finder. כל הזכויות שמורות.</p>
+                <p class="footer-disclaimer">האתר משתמש בקישורי שותפים של AliExpress</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
